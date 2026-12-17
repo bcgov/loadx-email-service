@@ -1,4 +1,4 @@
-FROM docker.io/phplist/phplist:3.7.0@sha256:403c58329e0c932d25bfbc337d0869b8e2f9bc3d072eb1dab9244dd3990d0582
+FROM docker.io/phplist/phplist:3.7.0@sha256:ca8a2b1295a85dd86c80f1eda272307d5a23a2d33084eacec46f97f255601661
 
 USER root
 
